@@ -8,4 +8,4 @@
 * [Alipne Linux docker container build](https://github.com/elico/alipnelinux-ndpi-docker) from @elico
 * [CentOS 7 docker container build](http://gogs.ngtech.co.il/elicro/centos7-dev-ndpi-vel) from @elico
 * [CentOS 7 kmod docker container build](http://gogs.ngtech.co.il/elicro/centos7-dev-ndpi-vel-kmod-rpm) from @elico , I have tested the module on a tiny server and it seems to work fine. We need more testers for this.
-* [CentOS 7 kmod repository details, it's the same for Squid-Cache Latest Stable](https://wiki.squid-cache.org/KnowledgeBase/CentOS#Squid-3.5) from @elico package name is "kmdod-xt_ndpi"
+* [CentOS 7 kmod repository details, it's the same for Squid-Cache Latest Stable](https://wiki.squid-cache.org/KnowledgeBase/CentOS#Squid-3.5) from @elico package name is "kmod-xt_ndpi"
