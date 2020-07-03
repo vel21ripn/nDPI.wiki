@@ -14,3 +14,6 @@
 
 ### Useful examples
 * [Ubuntu 16.04 nDPI bridge setup](https://github.com/vel21ripn/nDPI/issues/26#issuecomment-338062088) from @elico , An example on how to use nDPI on a bridge machine/interface (ie a switch).
+
+### Listing compiled protocols one liner
+`iptables -m ndpi --help |tail -n +$(( 1 + $(iptables -m ndpi --help |grep -n "Enabled protocols"|tail -n1|cut -d: -f1) )) |xargs -n1`
